@@ -1,0 +1,5 @@
+# 问题清单
+
+- 环境信息初次记录不准确：最初在步骤 1 环境清单中将系统版本写成 Windows 10、Node.js 状态写成“未检测到”，后由用户补充确认为 Windows 11 家庭中文版 (26200.7623)、Python 3.9.13、Node.js v20.20.1，已据此修正 `04-architecture.md` 与 `05-progress.md` 的环境描述。
+- 目录规划首次实现与实际代码位置不一致：初次执行实施计划步骤 2 时，误将后端/前端目录规划为项目根目录下的 `backend`、`frontend`，与现有代码实际放在 `src/backend`、`src/frontend` 的结构不符；已重新按照 `src` 作为统一代码目录进行规划，并同步修正 `directory-structure-plan.md`、`04-architecture.md` 与 `05-progress.md`。
+
